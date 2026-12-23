@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px system-ui, sans-serif; width: 240px; margin: 12px; color: #222; }
+  h1 { font-size: 14px; margin: 0 0 10px; }
+  label { display: flex; align-items: center; justify-content: space-between; margin: 8px 0; }
+  select { font: inherit; }
+  .keys { margin-top: 10px; padding-top: 8px; border-top: 1px solid #ddd; color: #555; line-height: 1.6; }
+  kbd { background: #eee; border-radius: 3px; padding: 0 4px; font-size: 11px; }
+  .note { color: #888; font-size: 11px; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <h1>Vision of You Speed-Up</h1>
+  <label>On <input type="checkbox" id="enabled"></label>
+  <label>Speed
+    <select id="speed">
+      <option value="2">2×</option>
+      <option value="4">4×</option>
+      <option value="8">8×</option>
+      <option value="10">10×</option>
+      <option value="16">16×</option>
+    </select>
+  </label>
+  <label>Auto-Next after videos <input type="checkbox" id="autoNext"></label>
+  <div class="keys">
+    <kbd>→</kbd>/<kbd>N</kbd> Next &nbsp; <kbd>←</kbd>/<kbd>P</kbd> Previous<br>
+    <kbd>1</kbd>–<kbd>9</kbd> pick a choice &nbsp; <kbd>Enter</kbd> Submit
+  </div>
+  <div class="note">Speed changes apply right away to videos; reload the page for the countdown timer. Chrome mutes audio above 4×.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
